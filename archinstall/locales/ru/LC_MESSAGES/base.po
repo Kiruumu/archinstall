@@ -1615,17 +1615,15 @@ msgstr "Регионы зеркала"
 msgid "Mirrors and repositories"
 msgstr "Дополнительные репозитории"
 
-#, fuzzy
 msgid "Selected mirror regions"
-msgstr "Регионы зеркала"
+msgstr "Выбранные регионы зеркал"
 
 #, fuzzy
 msgid "Custom servers"
 msgstr "Пользовательские зеркала"
 
-#, fuzzy
 msgid "Custom repositories"
-msgstr "Дополнительные репозитории"
+msgstr "Пользовательские репозитории"
 
 msgid "Only ASCII characters are supported"
 msgstr "Поддерживаются только символы ASCII"
@@ -1663,20 +1661,17 @@ msgstr "Пропустить выбор (если доступно)"
 msgid "Reset selection (if available)"
 msgstr "Сбросить выбор (если доступно)"
 
-#, fuzzy
 msgid "Select on single select"
-msgstr "Выберите проверку подписи"
+msgstr "Выбрать в режиме одиночного выбора"
 
-#, fuzzy
 msgid "Select on multi select"
-msgstr "Выберите часовой пояс"
+msgstr "Выбрать в режиме множественного выбора"
 
 msgid "Reset"
 msgstr "Сбросить"
 
-#, fuzzy
 msgid "Skip selection menu"
-msgstr "Выберите режим выполнения"
+msgstr "Пропустить меню выбора"
 
 msgid "Start search mode"
 msgstr "Запустить режим поиска"
@@ -1684,43 +1679,35 @@ msgstr "Запустить режим поиска"
 msgid "Exit search mode"
 msgstr "Выйти из режима поиска"
 
-#, fuzzy
 msgid "labwc needs access to your seat (collection of hardware devices i.e. keyboard, mouse, etc)"
-msgstr "Sway необходим доступ к вашему компьютеру (набор аппаратных устройств, т.е. клавиатура, мышь и т.д.)"
+msgstr "labwc требуется доступ к вашему набору устройств (клавиатуре, мыши и другим устройствам)"
 
-#, fuzzy
 msgid "Choose an option to give labwc access to your hardware"
-msgstr "Выберите опцию, чтобы предоставить Sway доступ к вашему оборудованию"
+msgstr "Выберите способ предоставления labwc доступа к вашему оборудованию"
 
-#, fuzzy
 msgid "niri needs access to your seat (collection of hardware devices i.e. keyboard, mouse, etc)"
-msgstr "Sway необходим доступ к вашему компьютеру (набор аппаратных устройств, т.е. клавиатура, мышь и т.д.)"
+msgstr "niri требуется доступ к вашему набору устройств (клавиатуре, мыши и другим устройствам)"
 
-#, fuzzy
 msgid "Choose an option to give niri access to your hardware"
-msgstr "Выберите опцию, чтобы предоставить Sway доступ к вашему оборудованию"
+msgstr "Выберите способ предоставления Niri доступа к вашему оборудованию"
 
-#, fuzzy
 msgid "Mark/Unmark as ESP"
-msgstr "Пометить/снять пометку как загрузочный"
+msgstr "Пометить/снять пометку ESP"
 
 msgid "Package group:"
-msgstr ""
+msgstr "Группа пакетов:"
 
-#, fuzzy
 msgid "Exit archinstall"
-msgstr "Справка Archinstall"
+msgstr "Выйти из Archinstall"
 
-#, fuzzy
 msgid "Reboot system"
-msgstr "Файловая система"
+msgstr "Перезагрузить систему"
 
-#, fuzzy
 msgid "chroot into installation for post-installation configurations"
-msgstr "Хотите ли вы использовать chroot в новой созданной установке и выполнить настройку после установки?"
+msgstr "Войти в установленную систему через chroot для выполнения настроек после установки"
 
 msgid "Installation completed"
-msgstr ""
+msgstr "Установка завершена"
 
 #, fuzzy
 msgid "What would you like to do next?"
